@@ -9,6 +9,14 @@
 
 쓰다가 마음에 드시면 [깃허브 저장소](https://github.com/chokr0078/four-folder)에서 스타(Star)를 눌러 주세요.
 
+## 받기
+
+[가장 새 버전 받기](https://github.com/chokr0078/four-folder/releases/latest) · [화면 사진과 자세한 설명](https://tools.chokyoungrae.com/tools/four-folder/)
+
+화면은 한국어로만 나옵니다.
+
+**English** — Four Folder Explorer shows up to four folders side by side in one window. The program itself is in Korean only. [Download](https://github.com/chokr0078/four-folder/releases/latest) · [Details in English](https://tools.chokyoungrae.com/en/tools/four-folder/)
+
 ## 쓰는 법
 
 이 글에서 「창」은 나눈 하나하나를 말합니다. 파란 테두리가 있는 창이 지금 쓰는 창이고, 즐겨찾기와 단축키는 그 창에서 움직입니다.
@@ -74,7 +82,7 @@
 - **SecureAge**는 `Malicious`라고만 적고 이유를 밝히지 않았습니다.
 - 개인이 만든 새 프로그램이라 받은 사람이 적고, 만든 곳을 증명하는 유료 전자 서명이 없습니다. 짐작으로 검사하는 백신은 이런 파일을 의심하곤 합니다.
 - 소스 코드를 모두 공개하니 무엇을 하는 프로그램인지 누구나 확인할 수 있습니다.
-- 이 저장소의 Releases 와 연장통(= 툴박스)에서 받은 파일에만 해당하는 말입니다. 다른 곳에서 받았다면 지우고 다시 받으세요. 백신은 끄지 마세요.
+- 이 저장소의 [Releases](https://github.com/chokr0078/four-folder/releases) 와 [연장통(= 툴박스)](https://tools.chokyoungrae.com/)에서 받은 파일에만 해당하는 말입니다. 다른 곳에서 받았다면 지우고 다시 받으세요. 백신은 끄지 마세요.
 
 **Antivirus warnings** — Results for version 0.1.0 on [VirusTotal](https://www.virustotal.com), checked on December 29, 2026. `FourFolder.exe`: **69 of 70 engines found nothing. Only SecureAge gave a warning.** **Such a warning is a false alarm.** The program contains no virus and nothing that steals your information. **SecureAge** reported only `Malicious` and gave no reason. It is a new program by one person, so few people have downloaded it, and it has no paid digital signature to prove who made it. Engines that rely on guesses often suspect such files. All of the source code is public, so anyone can check what the program does. This applies only to files from this repository's Releases page or the Toolbox (= Yeonjangtong) site. Please keep your antivirus on.
 
