@@ -1,0 +1,9 @@
+id = FourFolder
+name = 4폴더 탐색기
+repo = chokr0078/four-folder
+date = 2026-12-28
+built = FourFolder.exe
+file = FourFolder.exe
+file = LICENSE.txt
+file = THIRD-PARTY.txt
+file = README.txt 읽어 주세요.md
